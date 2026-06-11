@@ -1,6 +1,6 @@
-# 🏛️ AI-Based Idol Reconstruction and Restoration using Deep Learning
+#  AI-Based Idol Reconstruction and Restoration using Deep Learning
 
-## 📖 Overview
+## Overview
 
 Ancient Indian temples contain invaluable cultural heritage in the form of sculptures and idols. Over centuries, many of these artifacts have suffered damage due to weathering, erosion, and human activities.
 
@@ -8,7 +8,7 @@ This project presents an AI-powered digital restoration framework that reconstru
 
 ---
 
-## 🎯 Objectives
+##  Objectives
 
 * Digitally reconstruct damaged Sursundari idols.
 * Preserve cultural heritage using AI.
@@ -18,7 +18,7 @@ This project presents an AI-powered digital restoration framework that reconstru
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 | Technology | Purpose                 |
 | ---------- | ----------------------- |
@@ -35,7 +35,7 @@ This project presents an AI-powered digital restoration framework that reconstru
 
 ---
 
-## 📊 Performance Metrics
+## Performance Metrics
 
 | Metric           | Value   |
 | ---------------- | ------- |
@@ -45,24 +45,33 @@ This project presents an AI-powered digital restoration framework that reconstru
 
 ---
 
-## 📈 Sample Results
+##  Sample Results
 
 ### Image 1
 
 * Restoration Rate: 24.60%
 * Restoration Type: Major Restoration
 
+* <img width="940" height="793" alt="image" src="https://github.com/user-attachments/assets/58073644-a74d-4ae4-b599-499bad67c003" />
+
+
 ### Image 2
 
 * Restoration Rate: 1.66%
 * Restoration Type: Minor Restoration
+
+* <img width="968" height="817" alt="image" src="https://github.com/user-attachments/assets/d31baf15-fc22-4c93-98fc-5bfe0001c142" />
+
 
 ### Image 3
 
 * Restoration Rate: 20.55%
 * Restoration Type: Major Restoration
 
-## 🌟 Key Features
+* <img width="991" height="832" alt="image" src="https://github.com/user-attachments/assets/828e9d4c-b68e-475d-b728-72f77a3bd245" />
+
+
+## Key Features
 
 ✅ Automated Idol Restoration
 
@@ -75,12 +84,12 @@ This project presents an AI-powered digital restoration framework that reconstru
 ✅ Cultural Heritage Preservation
 
 ✅ Scalable Digital Restoration Pipeline
-<img width="1911" height="972" alt="image" src="https://github.com/user-attachments/assets/f5741626-f59d-4462-ab6e-56c4240236f4" />
+
 
 
 ---
 
-## 🚀 Future Work
+##  Future Work
 
 * 3D Idol Reconstruction
 * Multi-View Photogrammetry
