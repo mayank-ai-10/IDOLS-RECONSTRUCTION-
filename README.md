@@ -52,7 +52,7 @@ This project presents an AI-powered digital restoration framework that reconstru
 * Restoration Rate: 24.60%
 * Restoration Type: Major Restoration
 
-* <img width="940" height="793" alt="image" src="https://github.com/user-attachments/assets/58073644-a74d-4ae4-b599-499bad67c003" />
+  <img width="940" height="793" alt="image" src="https://github.com/user-attachments/assets/58073644-a74d-4ae4-b599-499bad67c003" />
 
 
 ### Image 2
@@ -60,7 +60,7 @@ This project presents an AI-powered digital restoration framework that reconstru
 * Restoration Rate: 1.66%
 * Restoration Type: Minor Restoration
 
-* <img width="968" height="817" alt="image" src="https://github.com/user-attachments/assets/d31baf15-fc22-4c93-98fc-5bfe0001c142" />
+ <img width="968" height="817" alt="image" src="https://github.com/user-attachments/assets/d31baf15-fc22-4c93-98fc-5bfe0001c142" />
 
 
 ### Image 3
@@ -68,7 +68,7 @@ This project presents an AI-powered digital restoration framework that reconstru
 * Restoration Rate: 20.55%
 * Restoration Type: Major Restoration
 
-* <img width="991" height="832" alt="image" src="https://github.com/user-attachments/assets/828e9d4c-b68e-475d-b728-72f77a3bd245" />
+ <img width="991" height="832" alt="image" src="https://github.com/user-attachments/assets/828e9d4c-b68e-475d-b728-72f77a3bd245" />
 
 
 ## Key Features
