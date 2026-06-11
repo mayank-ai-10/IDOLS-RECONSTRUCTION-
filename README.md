@@ -75,6 +75,8 @@ This project presents an AI-powered digital restoration framework that reconstru
 ✅ Cultural Heritage Preservation
 
 ✅ Scalable Digital Restoration Pipeline
+<img width="1911" height="972" alt="image" src="https://github.com/user-attachments/assets/f5741626-f59d-4462-ab6e-56c4240236f4" />
+
 
 ---
 
